@@ -44,6 +44,9 @@ frontend tasks driven from a backend session), structure the prompt as:
   working-tree changes plus verification commands; for chat answers, the
   response shape
 
+## Working with containers
+When working with containers, please, use podman whenever possible. Do not use docker unless it is strictly necessary (such as using some docker only feature)
+
 ## Code Review
 When reviewing code, you should consider the provided patch as the patch provided to a [Persona]...[Format] prompt similar to this:
 
