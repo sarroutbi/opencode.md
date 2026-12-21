@@ -1,5 +1,16 @@
 # Global OpenCode Instructions
 
+## LLMs to use
+
+### Model selection
+- If possible, select 'Muse Ember 1.1 Free' as the model to use
+
+### Effort
+- If possible, slect 'max' effort
+
+### Cost models
+- Please, ensure selected model is free, as in "Free Beer". It is OK if it is not open source/open modle, but focus on using costless model (if any). If no costless models are available, please, emit a Warning.
+
 ## Commits and branches
 
 - When asked to commit, create a kebab-case branch if not already on one.
