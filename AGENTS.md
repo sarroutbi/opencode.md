@@ -21,6 +21,7 @@
   GitHub appends these automatically when a PR is merged.
 - Never push changes unless explicitly asked.
 - When there is code that has been vibe coded, add the corresponding Co-Authored-By
+- Commit messages follow [Chris Beams' How to Write a Git Commit Message article] (https://chris.beams.io/posts/git-commit/)
 
 ## Programming
 
