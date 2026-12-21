@@ -30,6 +30,8 @@
 - Update README.md or AGENTS.md when changes require it.
 - When there is code that has been vibe coded, add the corresponding Co-Authored-By
 header when committing
+- After creating code, try to apply linters to the code that was generated:
+(pylint for Python code, clippy + fmt for Rust code, ...)
 
 ## Repository scope
 
